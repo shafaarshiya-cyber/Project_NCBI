@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCBI | Genomic Data Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="logo">
+            <i class="ph-bold ph-dna"></i>
+            <span>NCBI Hub</span>
+        </div>
+        
+        <ul class="menu-groups">
+            <li class="group-label">Core Databases</li>
+            <li><a href="#" class="active"><i class="ph ph-database"></i> PubMed</a></li>
+            <li><a href="#"><i class="ph ph-fingerprint"></i> Gene</a></li>
+            <li><a href="#"><i class="ph ph-molecule"></i> Protein</a></li>
+            <li><a href="#"><i class="ph ph-Selection-all"></i> Genome</a></li>
+            
+            <li class="group-label">Analysis Tools</li>
+            <li><a href="#"><i class="ph ph-lightning"></i> BLAST</a></li>
+            <li><a href="#"><i class="ph ph-chart-bar"></i> Primer-BLAST</a></li>
+            <li><a href="#"><i class="ph ph-tree-structure"></i> Taxonomy</a></li>
+        </ul>
+
+        <div class="user-profile">
+            <div class="avatar">JS</div>
+            <div class="info">
+                <p class="name">John Scientist</p>
+                <p class="status">Researcher</p>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content">
+        <header class="top-bar">
+            <h1>National Center for Biotechnology Information</h1>
+            <div class="status-indicator">
+                <span class="dot"></span> System Online
+            </div>
+        </header>
+
+        <section class="search-hero">
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" id="mainSearch" placeholder="Search sequences, genomes, and literature...">
+                    <kbd>/</kbd>
+                </div>
+                <div class="search-actions">
+                    <button class="btn-primary">Search</button>
+                    <button class="btn-secondary">Advanced</button>
+                </div>
+            </div>
+            <div class="search-tags">
+                <span>Trending:</span>
+                <a href="#">SARS-CoV-2</a>
+                <a href="#">CRISPR-Cas9</a>
+                <a href="#">BRCA1</a>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <div class="card">
+                <h3>Latest Sequences</h3>
+                <p>Real-time updates from GenBank.</p>
+            </div>
+            <div class="card">
+                <h3>Literature Trends</h3>
+                <p>Newest publications in Molecular Biology.</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Simple interaction for the search bar
+        const searchInput = document.getElementById('mainSearch');
+        searchInput.addEventListener('focus', () => {
+            document.querySelector('.search-input-wrapper').style.borderColor = 'var(--primary-color)';
+        });
+        searchInput.addEventListener('blur', () => {
+            document.querySelector('.search-input-wrapper').style.borderColor = 'var(--border-color)';
+        });
+    </script>
+</body>
+</html>
